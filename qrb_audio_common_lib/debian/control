@@ -6,6 +6,7 @@ Rules-Requires-Root: no
 Build-Depends:
  debhelper-compat (= 13),
  cmake,
+ libasound2-dev,
  libpulse-dev,
  libsndfile1-dev,
 Standards-Version: 4.6.2

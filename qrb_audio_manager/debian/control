@@ -6,6 +6,7 @@ Rules-Requires-Root: no
 Build-Depends:
  debhelper-compat (= 13),
  cmake,
+ qrb-audio-common-lib-dev,
 Standards-Version: 4.6.2
 Homepage: https://github.com/qualcomm-qrb-ros/qrb_ros_audio_service
 

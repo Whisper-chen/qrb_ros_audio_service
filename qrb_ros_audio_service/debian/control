@@ -2,7 +2,7 @@ Source: ros-lyrical-qrb-ros-audio-service
 Section: misc
 Priority: optional
 Maintainer: yuchpan <quic_yuchpan@qti.qualcomm.com>
-Build-Depends: debhelper-compat (= 13), ros-lyrical-ament-cmake, ros-lyrical-ament-cmake-auto, ros-lyrical-ament-lint-auto <!nocheck>, ros-lyrical-ament-lint-common <!nocheck>, ros-lyrical-rclcpp, ros-lyrical-rclcpp-action, ros-lyrical-rclcpp-components, qrb-audio-manager-dev, ros-lyrical-qrb-ros-audio-service-msgs
+Build-Depends: debhelper-compat (= 13), ros-lyrical-ament-cmake, ros-lyrical-ament-cmake-auto, ros-lyrical-ament-lint-auto <!nocheck>, ros-lyrical-ament-lint-common <!nocheck>, ros-lyrical-rclcpp, ros-lyrical-rclcpp-action, ros-lyrical-rclcpp-components, qrb-audio-manager-dev, qrb-audio-common-lib-dev, ros-lyrical-qrb-ros-audio-service-msgs
 Homepage: https://github.com/qualcomm-qrb-ros/qrb_ros_audio_service
 Standards-Version: 3.9.2
 
